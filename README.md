@@ -10,10 +10,10 @@
 <p align="center">早安午安晚安！祝各位都有愉快的一天</p>
 
 <p align="center">
-  <strong><a href="">Website</a></strong> |
-  <strong><a href="">Twitter(X)</a></strong> |
-  <strong><a href="">Bluesky</a></strong> |
-  <strong><a href="">Discord</a></strong> |
+  <strong><a href="https://blog.chender.dpdns.org/">Website</a></strong> |
+  <strong><a href="https://x.com/ROCchender">Twitter(X)</a></strong> |
+  <strong><a href="https://www.facebook.com/profile.php?id=100011327460170&mibextid=ZbWKwL">Facebook</a></strong> |
+  <strong><a href="">ig</a></strong> |
   <strong><a href="">PGP</a></strong>
 </p>
 
