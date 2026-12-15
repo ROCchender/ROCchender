@@ -12,9 +12,7 @@
 <p align="center">
   <strong><a href="https://blog.chender.dpdns.org/">Website</a></strong> |
   <strong><a href="https://x.com/ROCchender">Twitter(X)</a></strong> |
-  <strong><a href="https://www.facebook.com/profile.php?id=100011327460170&mibextid=ZbWKwL">Facebook</a></strong> |
-  <strong><a href="">ig</a></strong> |
-  <strong><a href="">PGP</a></strong>
+  <strong><a href="https://www.facebook.com/profile.php?id=100011327460170&mibextid=ZbWKwL">Facebook</a></strong>
 </p>
 
 <table align="center">
